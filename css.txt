@@ -1,0 +1,104 @@
+/* main container */
+.main-post {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* form wrapper */
+  .sub {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* inner form box */
+  .sub-post {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px;
+    width: 550px;
+    border-radius: 10px;
+  }
+  
+  /* heading */
+  h1 {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  /* inputs */
+  .main-post input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  .main-post input:focus {
+    border-color: rgb(78, 131, 230);
+  }
+  
+  /* textarea */
+  textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    resize: none;
+  }
+  
+  /* error */
+  .error {
+    color: red;
+    font-size: 14px;
+  }
+  
+  /* image */
+  img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  /* ================= BUTTON SECTION ================= */
+  
+  .post-btn {
+    display: flex;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  /* 🔵 New Post → Add Post center */
+  .create-mode {
+    justify-content: center;
+  }
+  
+  /* 🟡 Edit Post → Cancel + Update center */
+  .edit-mode {
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  /* buttons */
+  .post-btn button {
+    width: 180px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* submit */
+  .submit {
+    background-color: #5a8af0;
+    color: white;
+  }
+  
+  /* cancel */
+  .cancel {
+    background-color: #4aa3df;
+    color: white;
+  }
+  

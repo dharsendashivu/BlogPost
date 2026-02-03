@@ -1,0 +1,122 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: #5d88fc;
+    color: white;
+  }
+  
+  /* left title */
+  h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-left: 10px;
+  }
+  
+  /* center menu */
+  ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+  }
+  
+  ul li {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+  }
+  
+  .active-link {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+  }
+  
+  /* 🔥 RIGHT SIDE (Dark + A) */
+  nav span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+  }
+  
+  /* Profile Button (A) */
+  .abc {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: bold;
+    background: white;
+    color: #5d88fc;
+    border: 2px solid white;
+    cursor: pointer;
+  }
+  
+  .abc:hover {
+    background: #e6ecff;
+  }
+
+  .nav-dark{
+        background: rgb(96, 143, 243);
+  }
+  .nav-light{
+    background: black;
+  }
+
+
+  /* 🔥 REMOVE DEFAULT BODY GAP */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Home wrapper */
+.home-page {
+  min-height: calc(100vh - 70px); /* navbar height */
+  padding-bottom: 80px;
+}
+
+/* Title fix */
+.home-title {
+  text-align: center;
+  margin: 0;          /* 🔥 VERY IMPORTANT */
+  padding: 20px 0;
+}
+
+/* No data center */
+.no-data {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Scroll button */
+.scroll-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.scroll-btn img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}

@@ -1,0 +1,127 @@
+/* WRAPPER - Full screen color fix */
+.explore-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  padding-bottom: 50px;
+}
+
+/* Mode Colors (Tamara Original) */
+.explore-wrapper.light {
+  background: black;
+  color: rgb(96, 143, 243);
+}
+
+.explore-wrapper.dark {
+  background: rgb(96, 143, 243);
+  color: black;
+}
+
+/* HEADER & TOGGLE BUTTON */
+.explore-posts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Create Post Button Style */
+.toggle-form-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* SEARCH */
+.input-box {
+  width: 260px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  border: 2px solid #555;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* FORM (Create Post Section) - COLOR KADHI NAKHYO */
+.mainfrom {
+  /* background ane blur kadhi nakhyu che */
+  padding: 20px;
+  margin: 0 40px 30px 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Khali light border rakhi che */
+}
+
+.mainfrom form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mainfrom input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white; /* Input field white rahese jethi lkhelu dekhay */
+  color: black;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.submit {
+  background: rgb(57, 59, 218);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancel {
+  background: rgb(233, 73, 81);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* CARD GRID (Fix for 1 row 3 posts) */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 25px;
+  padding: 0 40px;
+  flex-grow: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .card-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .explore-posts { flex-direction: column; gap: 15px; }
+  .card-container { grid-template-columns: 1fr; }
+  .input-box { width: 100%; }
+}

@@ -1,0 +1,110 @@
+/* ================= CARD ================= */
+
+.card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    box-shadow: 10px 19px 45px -15px rgba(0, 0, 0, 0.75);
+    height: 550px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 12px;
+    overflow: hidden;          /* 🔥 image box ma rahe */
+    transition: transform 0.3s ease;
+}
+
+/* ================= IMAGE ================= */
+
+.card img {
+    width: 300PX;
+    height: 250px;
+    object-fit: cover;         /* 🔥 image stretch nahi thay */
+    display: block;
+    padding: 0;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    padding: 40PX;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 🔥 3 cards per row */
+    gap: 30px;
+    padding: 30px;
+    justify-items: center;
+}
+
+/* ================= CONTENT ================= */
+
+.card-content p {
+    margin: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+
+/* ================= BUTTON AREA ================= */
+
+.card-btn {
+    margin-top: auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn-edt {
+    background-color: #5d88fc;
+    color: white;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-dlt {
+    background-color: red;
+    color: white;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ================= HOVER ================= */
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: #bfcef8;
+}
+
+/* ================= MODE ================= */
+
+.home-page.light {
+    background: black;
+    color: rgb(96, 143, 243);
+}
+
+.home-page.dark {
+    background: rgb(96, 143, 243);
+    color: black;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr); /* tablet */
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr; /* mobile */
+    }
+}

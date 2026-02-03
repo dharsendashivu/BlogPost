@@ -1,0 +1,57 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style for the dropdown (Select) */
+.pagination select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.pagination select:focus {
+  border-color: #007bff;
+}
+
+/* Style for buttons */
+.pagination button {
+  padding: 8px 16px;
+  border: 1px solid #1c81ec;
+  background-color: #1c81ec;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #0056b3;
+  border-color: #004a9b;
+}
+
+/* Style for disabled buttons */
+.pagination button:disabled {
+  background-color: #e9ecef;
+  border-color: #dee2e6;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Style for the text (Page X of Y) */
+.pagination span {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  min-width: 100px;
+  text-align: center;
+}
